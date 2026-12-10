@@ -1,6 +1,6 @@
 # 1st edition
 last update
-2.53am---------02/12/2026
+10.47am---------10/12/2026
 
 
 🌐 **লাইভ সাইট:** [বাংলা সাহিত্য: তিন যুগের পাঠ-গাইড](https://donquixote-doflaming.github.io/Bengaliliterature1/)
